@@ -1,4 +1,4 @@
-//find the inter section point of a given y in linked list  prutforce approach-1(using iterative technique)
+//find the inter section point of a given y in linked list  brutforce approach-1(using iterative technique)
 #include <bits/stdc++.h>
 using namespace std;
 class ListNode {
