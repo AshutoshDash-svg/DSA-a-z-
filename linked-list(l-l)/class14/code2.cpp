@@ -42,7 +42,7 @@ node* createList(vector<int>& arr, int pos) {
     return head;
 }
 int main(){
-    vector<int> arr = {3, 2, 0, -4};
+    vector<int> arr = {3, 2, 0,-5};
     int pos=1;
     node* head = createList(arr,pos);
     if (detectcycle(head)) {
