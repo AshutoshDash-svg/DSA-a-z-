@@ -72,9 +72,9 @@ int main(){
     printlist(head);
 
     if(ispalindrome(head)){
-        cout<<"palindrome";
+        cout<<"this is a palindrome number: ";
     }else{
-        cout<<"not palindrome";
+        cout<<"this is not a palindrome number: ";
     }
     return 0;
 }

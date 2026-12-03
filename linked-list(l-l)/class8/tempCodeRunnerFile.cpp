@@ -1,0 +1,1 @@
+//remove the nth node from the end(optimal approach)
