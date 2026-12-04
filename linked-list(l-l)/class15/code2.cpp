@@ -33,12 +33,9 @@ int lenghtofloop(node* head){
 }
 node* createList(vector<int>& arr, int pos) {
     if (arr.empty()) return nullptr;
-
     node* head = new node(arr[0]);
     node* tail = head;
-
     node* loopNode = (pos == 0) ? head : nullptr;
-
     for (int i = 1; i < arr.size(); i++) {
         tail->next = new node(arr[i]);
         tail = tail->next;
@@ -47,22 +44,16 @@ node* createList(vector<int>& arr, int pos) {
             loopNode = tail;
         }
     }
-
     if (pos != -1) {
         tail->next = loopNode;
     }
-
     return head;
 }
 int main(){
     vector<int> arr = {3, 2, 0, -4};
     int pos = 1;
-
     node* head = createList(arr, pos);
-
     int ans = lenghtofloop(head);
-
     cout << "Length of loop: " << ans;
-
     return 0;
 }
