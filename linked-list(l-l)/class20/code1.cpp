@@ -1,4 +1,4 @@
-//remove all the duplicates from a double linked list
+//remove all the duplicates from a sorted double linked list
 #include<iostream>
 #include<vector>
 using namespace std;
