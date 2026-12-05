@@ -69,7 +69,7 @@ void printList(node* head) {
 // Driver code.
 int main() {
     vector<int> values = {1, 2, 3, 4, 5, 6};
-    int k = 18;
+    int k = 20;
     node* head = buildList(values);
     node* answer = rotatenode(head, k);
     printList(answer);
