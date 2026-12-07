@@ -1,4 +1,4 @@
-//rotatetate linked list
+//rotatetate linked list in k groups
 #include<iostream>
 #include<vector>
 using namespace std;
