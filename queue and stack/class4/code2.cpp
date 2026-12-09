@@ -1,4 +1,4 @@
-//implement queue using stack
+//implement queue using stack(optimal approach)
 #include<bits/stdc++.h>
 #include<iostream>
 using namespace std;
