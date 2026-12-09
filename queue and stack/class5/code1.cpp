@@ -29,7 +29,7 @@ for(char ch:s){
     return st.empty();
 }
 int main(){
-    string s="{([)}";
+    string s="{([])}";
     cout<<(isbalenced(s)?"true":"false")<<endl;
     return 0;
 }
