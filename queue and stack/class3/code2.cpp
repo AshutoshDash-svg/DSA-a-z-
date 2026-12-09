@@ -50,16 +50,13 @@ bool isempty(){
     return start=nullptr;
 };
 int main() {
-
     push(10);
     push(20);
     push(30);
-
     cout << top() << endl;
     cout << pop() << endl;
     cout << top() << endl;
     cout << size() << endl;
     cout << (isempty() ? "true" : "false") << endl;
-
     return 0;
 }
