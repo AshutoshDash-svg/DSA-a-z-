@@ -1,4 +1,6 @@
 //implement stack using queue
+//stack=LIFO
+//queue=FIFO
 #include<bits/stdc++.h>
 #include<iostream>
 #include<vector>
