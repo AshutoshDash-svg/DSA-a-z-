@@ -1,3 +1,4 @@
+//impliment stack using linked list
 #include<bits/stdc++.h>
 #include<iostream>
 #include<vector>
