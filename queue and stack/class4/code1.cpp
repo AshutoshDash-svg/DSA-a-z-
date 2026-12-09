@@ -41,16 +41,13 @@ int size(){
     return q.size();
 }
 int main() {
-
     push(10);
     push(20);
     push(30);
-
     cout << top() << endl;
     cout << pop() << endl;
     cout << top() << endl;
     cout << size() << endl;
     cout << (empty() ? "true" : "false") << endl;
-
     return 0;
 }
