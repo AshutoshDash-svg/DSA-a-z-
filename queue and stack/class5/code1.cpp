@@ -21,7 +21,6 @@ for(char ch:s){
     }
     if(ch=='}'&& topbracket!='{'){
         return false;
-
     }
     st.pop();
 

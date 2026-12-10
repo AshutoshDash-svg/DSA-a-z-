@@ -55,3 +55,25 @@ int main(){
     cout<<"postfix=: "<<infixtopostfix(s);
     return 0;
 }
+//diagramatically representation
+// 2+6*d(k^d)
+
+
+// Stack shown from bottom to top.
+// Character	  Stack	                  Postfix
+// 2	          Empty	                    2
+// +	            +	                    2
+// 6	            +	                    26
+// *	           + *	                    26
+// d	           + *	                    26d
+// (	           + * (	                26d
+// k	           + * (	                26dk
+// ^	           + * ( ^	                26dk
+// d	           + * ( ^	                26dkd
+// )	           + *	                    26dkd^
+// End	           Empty	                26dkd^*+
+
+
+
+// Final Output
+// 26dkd^*+
