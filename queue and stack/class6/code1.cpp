@@ -51,7 +51,7 @@ string infixtopostfix(string s){
     return ans;
 }
 int main(){
-    string s="a+b*d(k^d)";
+    string s="2+6*d(k^d)";
     cout<<"postfix=: "<<infixtopostfix(s);
     return 0;
 }
