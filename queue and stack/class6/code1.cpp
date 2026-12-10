@@ -1,3 +1,4 @@
+//convert infix to postfix
 #include<bits/stdc++.h>
 #include<iostream>
 using namespace std;
@@ -42,7 +43,6 @@ string infixtopostfix(string s){
     }
     st.push(ch);
         }
-
     }
     while(!st.empty()){
         ans+=st.top();
