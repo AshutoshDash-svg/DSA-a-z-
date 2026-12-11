@@ -11,7 +11,7 @@ bool isOperator(char ch){
 string prefixToPostfix(string s){
 
     stack<string> st;
-
+    
     // Traverse right to left
     for(int i=s.size()-1; i>=0; i--){
         char ch=s[i];
