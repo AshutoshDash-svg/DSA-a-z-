@@ -1,4 +1,4 @@
-//find next greater element(using monotonoc stack)(this is the brutforce approach )
+//find next greater element(this is the brutforce approach )
 #include<bits/stdc++.h>
 using namespace std;
 vector<int> nextgreaterelement(vector<int>& arr){
