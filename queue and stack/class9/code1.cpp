@@ -19,7 +19,7 @@ class solution{
     }
 };
 int main(){
-    vector<int> nums={2,1,2,4,3};
+    vector<int> nums={4,3,7,9,1,4,0};
     solution obj;
     vector<int> answer=obj.nextgreaterelement(nums);
     for(int values:answer){
